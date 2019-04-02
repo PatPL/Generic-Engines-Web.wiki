@@ -8,3 +8,4 @@
 * [SRB guide](https://github.com/PatPL/Generic-Engines-Web/wiki/SRB-guide)
 * [Internal tank config](https://github.com/PatPL/Generic-Engines-Web/wiki/Internal-tank-config)
 * [Multimode engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multimode-engine-config)
+* [Multiconfig engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multiconfig-engine-config)
