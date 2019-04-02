@@ -36,7 +36,7 @@ Finally, add a tank to the part. The input box will suggest estimated tank volum
 
 ***
 
-![](https://imgur.com/lXT5gmw.png)
+![](https://imgur.com/7NrEW2v.png)
 
 Now that all SRB-crucial settings are set, you can change other options.
 
