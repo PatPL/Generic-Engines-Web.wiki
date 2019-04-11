@@ -124,13 +124,15 @@ Some models use textures from the base game. Check the .cfg file of the part fro
     texture = model002 , Squad/Parts/Engine/liquidEngineLV-N/model002
     texture = fairing , Squad/Parts/Engine/liquidEngineLV-N/model003
 
+![](https://imgur.com/ytQ7eor.png)
+
 Copy all of these.
 
     TextureDefinitions: `
-    texture = model000 , Squad/Parts/Engine/liquidEngineLV-N/model000
-    texture = model001_NRM , Squad/Parts/Engine/liquidEngineLV-N/model001	
-    texture = model002 , Squad/Parts/Engine/liquidEngineLV-N/model002
-    texture = fairing , Squad/Parts/Engine/liquidEngineLV-N/model003
+        texture = model000 , Squad/Parts/Engine/liquidEngineLV-N/model000
+        texture = model001_NRM , Squad/Parts/Engine/liquidEngineLV-N/model001	
+        texture = model002 , Squad/Parts/Engine/liquidEngineLV-N/model002
+        texture = fairing , Squad/Parts/Engine/liquidEngineLV-N/model003
     `,
 
 ### ModelFiles
@@ -139,11 +141,11 @@ First, place the model (.mu) in the files/[Mod name]/[Optionally separate folder
 Then, select the model in Blender, and check which texture files it uses (see on the picture below). Copy these files in the same place as the model. If TextureDefinitions defines other files (fairing in this example), copy them too.
 
     ModelFiles: [
-    "files/models/SXT/NERVA/portlyman.mu",
-    "files/models/SXT/NERVA/fairing.dds",
-    "files/models/SXT/NERVA/model000.dds",
-    "files/models/SXT/NERVA/model001_NRM.dds",
-    "files/models/SXT/NERVA/model002.dds"
+        "files/models/SXT/NERVA/portlyman.mu",
+        "files/models/SXT/NERVA/fairing.dds",
+        "files/models/SXT/NERVA/model000.dds",
+        "files/models/SXT/NERVA/model001_NRM.dds",
+        "files/models/SXT/NERVA/model002.dds"
     ],
 
 ![](https://imgur.com/5jDTdCX.png)
@@ -153,3 +155,35 @@ Then, select the model in Blender, and check which texture files it uses (see on
 This is the path to the model (*.mu), but with 'files' replaced with GenericEngines, and without extension.
 
 `ModelPath: "GenericEngines/models/SXT/NERVA/portlyman",`
+
+### CanAttachOnModel
+Should you be able to attach ther parts to this part? Good for SRBs. The collider should resemble the model as much as possible
+
+`CanAttachOnModel: false,`
+
+### OriginalTankVolume
+The volume of the tanks on the model with the original (in blender) size. Unit: L. Kinda tricky to calculate. 1 unit in Blender is 1m. Use that. Try adding toruses, cyllinders or spheres, and make then tank sized. Then calculate their volume.
+
+`OriginalTankVolume: 0,`
+
+An example:
+![](https://imgur.com/lysJIcy.png)
+
+### RadialAttachment
+If false, the engine will attach without a node like most RO engines. (For bottom mounted engines)
+
+If true, the engine will attach like SRBs in vanilla KSP. (For side mounted engines)
+
+`RadialAttachment: false,`
+
+### RadialAttachmentPoint
+How far off center should be the engine's radial attachment node? Keep 0 if RadialAttachment is false.
+
+Should be ~1/2 of the OriginalBaseWidth
+
+`RadialAttachmentPoint: 0,`
+
+### ImageSource
+The URL to the model preview in the model selector. Try to keep the same name as in the comment to avoid conflicts.
+
+`ImageSource: "img/modelPreviews/NERVAwide.png",`
