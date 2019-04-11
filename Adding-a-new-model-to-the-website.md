@@ -224,7 +224,7 @@ This is the final object. The model should be ready.
         OriginalTankVolume: 0,
         RadialAttachment: false,
         RadialAttachmentPoint: 0,
-        ImageSource: "img/load32.gif",
+        ImageSource: "img/modelPreviews/NERVAwide.png",
         get ImageLabel(): string { return this.ModelName }
     }
 
