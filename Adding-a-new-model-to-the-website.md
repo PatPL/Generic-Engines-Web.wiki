@@ -34,6 +34,16 @@ Currently, the 'models' array is not indexed. This might change in the future. F
 
 `//Model.NERVAwide`
 
+### ModelName
+This is the name shown on the website.
+
+`ModelName: "NERVA wide",`
+
+### ModelType
+Used to group engines back when the engines were selected from a dropdown list. Not used for now, but might have some use in the future. Try to use 'Fake' for made up models, and 'IRL' for models based on real engines. You can see all options in the EngineGroupType enum, in Enums/EngineGroupType.ts.
+
+`ModelType: EngineGroupType.Fake,`
+
 ### HiddenMuObjects
 GE's engines use neither fairings, nor any additional adaptors. That's why they have to be hidden in game. This array has names of objects, that have to be hidden. Our model has a fairing, so I have to hide it. I find the fairing in the Blender's Outliner, and copy the fairing's name. I paste this name in the array. Then I delete the fairing from the scene. You should also remove any colliders from the scene, as they just obscure the view. Don't type collider's names in the array though.
 
@@ -42,3 +52,16 @@ GE's engines use neither fairings, nor any additional adaptors. That's why they 
     ],
 
 ![](https://imgur.com/03OcLlW.png)
+
+
+### ThrustTransformName
+This is the origin of the thrust. Find appropiate empty node in Blender, and copy the name. Most likely It'll be called 'thrustTransform', and will be located near the engine bell.
+
+`ThrustTransformName: "thrustTransform",`
+
+![](https://imgur.com/sOfg0hM.png)
+
+### GimbalTransformName
+This is the object, that will be gimballed. Make sure the origin of the object is in the right place, and that thrustTransform's node is a child of the object. Try to rotate the object around in blender and see whether it looks right. This model has no nozzle object, so I'll paste in the thrustTransform's name.
+
+`GimbalTransformName: "thrustTransform",`
