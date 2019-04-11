@@ -9,3 +9,6 @@
 * [Internal tank config](https://github.com/PatPL/Generic-Engines-Web/wiki/Internal-tank-config)
 * [Multimode engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multimode-engine-config)
 * [Multiconfig engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multiconfig-engine-config)
+
+### How to contribute
+* [Adding your first engine to the website](https://github.com/PatPL/Generic-Engines-Web/wiki/Adding-a-new-model-to-the-website)
