@@ -65,3 +65,22 @@ This is the origin of the thrust. Find appropiate empty node in Blender, and cop
 This is the object, that will be gimballed. Make sure the origin of the object is in the right place, and that thrustTransform's node is a child of the object. Try to rotate the object around in blender and see whether it looks right. This model has no nozzle object, so I'll paste in the thrustTransform's name.
 
 `GimbalTransformName: "thrustTransform",`
+
+### OriginalBellWidth
+This is the width of the bell. To measure it, move the 1m cyllinder near the bell, press 's', and move the mouse, so that the cyllinder just barely covers the entire bell. The scale of the cyllinder is the value you should enter.
+
+`OriginalBellWidth: 2.074,`
+
+![](https://imgur.com/fu2JOGy.png)
+
+### OriginalBaseWidth
+Same thing as above, but with the base of the engine.
+
+`OriginalBaseWidth: 2.895,`
+
+![](https://imgur.com/sK03FY5.png)
+
+### PlumeSizeMultiplier
+This one's tough, because it has no representation in Blender. I've noticed that aiming for 85-90% of the OriginalBellWidth seems to fit most of the times. Is plume's size doesn't fit the bell, you'll have to tweak this value.
+
+`PlumeSizeMultiplier: 1.8,`
