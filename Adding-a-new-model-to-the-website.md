@@ -84,3 +84,24 @@ Same thing as above, but with the base of the engine.
 This one's tough, because it has no representation in Blender. I've noticed that aiming for 85-90% of the OriginalBellWidth seems to fit most of the times. Is plume's size doesn't fit the bell, you'll have to tweak this value.
 
 `PlumeSizeMultiplier: 1.8,`
+
+### PlumePositionOffset
+This is the offset of plume's origin relative to thrustTransform. If the plume should appear above the thrustTransform, the offset should be negative, and if the plume should appear below the thrustTransform, the offset should be positive. You can find this offset by selecting the thrustTransform in blender, pressing 'gz', and moving the thrustTransform roughly to the middle of the bell. The offset will be in the lower left corner
+
+`PlumePositionOffset: -2,`
+
+![](https://imgur.com/NKlqDNK.png)
+
+### NodeStackTop
+Make the cyllinder small, and move it to where the top stack node should be. Then copy the cyllinder's Z position.
+
+`NodeStackTop: 0.05,`
+
+![](https://imgur.com/EyxqX8l.png)
+
+### NodeStackBottom
+Same as above, but on the bottom of the engine
+
+`NodeStackBottom: -5.74,`
+
+![](https://imgur.com/KrIoriI.png)
