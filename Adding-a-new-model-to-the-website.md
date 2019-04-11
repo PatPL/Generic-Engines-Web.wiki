@@ -39,6 +39,11 @@ This is the name shown on the website.
 
 `ModelName: "NERVA wide",`
 
+### ImageLabel
+This is the name of the engine in the model selector. Should be the same as the ModelName, but can be overridden
+
+`get ImageLabel(): string { return this.ModelName }`
+
 ### ModelType
 Used to group engines back when the engines were selected from a dropdown list. Not used for now, but might have some use in the future. Try to use 'Fake' for made up models, and 'IRL' for models based on real engines. You can see all options in the EngineGroupType enum, in Enums/EngineGroupType.ts.
 
@@ -105,3 +110,46 @@ Same as above, but on the bottom of the engine
 `NodeStackBottom: -5.74,`
 
 ![](https://imgur.com/KrIoriI.png)
+
+### OriginalHeight
+Usually should be equal to NodeStackTop - NodeStackBottom, but can be overridden. Then that would be equal to the Z scale of the cyllinder on the model.
+
+`get OriginalHeight (): number { return this.NodeStackTop - this.NodeStackBottom; },`
+
+### TextureDefinitions
+Some models use textures from the base game. Check the .cfg file of the part from the original mod, and look for stuff that looks like this:
+
+    texture = model000 , Squad/Parts/Engine/liquidEngineLV-N/model000
+    texture = model001_NRM , Squad/Parts/Engine/liquidEngineLV-N/model001	
+    texture = model002 , Squad/Parts/Engine/liquidEngineLV-N/model002
+    texture = fairing , Squad/Parts/Engine/liquidEngineLV-N/model003
+
+Copy all of these.
+
+    TextureDefinitions: `
+    texture = model000 , Squad/Parts/Engine/liquidEngineLV-N/model000
+    texture = model001_NRM , Squad/Parts/Engine/liquidEngineLV-N/model001	
+    texture = model002 , Squad/Parts/Engine/liquidEngineLV-N/model002
+    texture = fairing , Squad/Parts/Engine/liquidEngineLV-N/model003
+    `,
+
+### ModelFiles
+First, place the model (.mu) in the files/[Mod name]/[Optionally separate folder]/
+
+Then, select the model in Blender, and check which texture files it uses (see on the picture below). Copy these files in the same place as the model. If TextureDefinitions defines other files (fairing in this example), copy them too.
+
+    ModelFiles: [
+    "files/models/SXT/NERVA/portlyman.mu",
+    "files/models/SXT/NERVA/fairing.dds",
+    "files/models/SXT/NERVA/model000.dds",
+    "files/models/SXT/NERVA/model001_NRM.dds",
+    "files/models/SXT/NERVA/model002.dds"
+    ],
+
+![](https://imgur.com/5jDTdCX.png)
+![](https://imgur.com/QgsDQXz.png)
+
+### ModelPath
+This is the path to the model (*.mu), but with 'files' replaced with GenericEngines, and without extension.
+
+`ModelPath: "GenericEngines/models/SXT/NERVA/portlyman",`
