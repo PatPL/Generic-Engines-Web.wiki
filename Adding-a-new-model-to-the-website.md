@@ -157,7 +157,7 @@ This is the path to the model (*.mu), but with 'files' replaced with GenericEngi
 `ModelPath: "GenericEngines/models/SXT/NERVA/portlyman",`
 
 ### CanAttachOnModel
-Should you be able to attach ther parts to this part? Good for SRBs. The collider should resemble the model as much as possible
+Should you be able to attach other parts to this part? Good for SRBs. The collider should resemble the model as much as possible
 
 `CanAttachOnModel: false,`
 
