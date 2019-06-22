@@ -151,6 +151,12 @@ Then, select the model in Blender, and check which texture files it uses (see on
 ![](https://imgur.com/5jDTdCX.png)
 ![](https://imgur.com/QgsDQXz.png)
 
+#### (UPDATE)
+Now you can check with 100% certainty which files does the model need using my muTS tool.
+[Navigate to the tool's demo page](https://patpl.github.io/muTS/), then upload the model and view output in browser's console. All of the textures used in this model will be listed in first MuObject of the returned object.
+
+![](https://imgur.com/ACG1LQV.png)
+
 ### ModelPath
 This is the path to the model (*.mu), but with 'files' replaced with GenericEngines, and without extension.
 
