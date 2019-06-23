@@ -136,9 +136,9 @@ Copy all of these.
     `,
 
 ### ModelFiles
-First, place the model (.mu) in the files/[Mod name]/[Optionally separate folder]/
+First, place the model (.mu) in the files/[Mod name]/[Optionally separate folder]/ directory. Add the path to the file to the array.
 
-Then, select the model in Blender, and check which texture files it uses (see on the picture below). Copy these files in the same place as the model. If TextureDefinitions defines other files (fairing in this example), copy them too.
+Then, visit this site an upload the .mu file. The site will list every texture file used in the model. Copy every required file to the same directory as above, and add paths to these files to the array.
 
     ModelFiles: [
         "files/models/SXT/NERVA/portlyman.mu",
@@ -148,14 +148,7 @@ Then, select the model in Blender, and check which texture files it uses (see on
         "files/models/SXT/NERVA/model002.dds"
     ],
 
-![](https://imgur.com/5jDTdCX.png)
-![](https://imgur.com/QgsDQXz.png)
-
-#### (UPDATE)
-Now you can check with 100% certainty which files does the model need using my muTS tool.
-[Navigate to the tool's demo page](https://patpl.github.io/muTS/), then upload the model and view output in browser's console. All of the textures used in this model will be listed in first MuObject of the returned object.
-
-![](https://imgur.com/ACG1LQV.png)
+![](https://i.imgur.com/IWrRyHs.png)
 
 ### ModelPath
 This is the path to the model (*.mu), but with 'files' replaced with GenericEngines, and without extension.
