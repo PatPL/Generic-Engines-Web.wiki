@@ -138,7 +138,9 @@ Copy all of these.
 ### ModelFiles
 First, place the model (.mu) in the files/[Mod name]/[Optionally separate folder]/ directory. Add the path to the file to the array.
 
-Then, visit this site an upload the .mu file. The site will list every texture file used in the model. Copy every required file to the same directory as above, and add paths to these files to the array.
+Then, visit [this site](https://patpl.github.io/muTS/textures.html) and upload the .mu file. The site will list every texture file used in the model. Copy every required file to the same directory as above, and add paths to these files to the array.
+
+![](https://imgur.com/jQauf7q.png)
 
     ModelFiles: [
         "files/models/SXT/NERVA/portlyman.mu",
@@ -147,8 +149,6 @@ Then, visit this site an upload the .mu file. The site will list every texture f
         "files/models/SXT/NERVA/model001_NRM.dds",
         "files/models/SXT/NERVA/model002.dds"
     ],
-
-![](https://i.imgur.com/IWrRyHs.png)
 
 ### ModelPath
 This is the path to the model (*.mu), but with 'files' replaced with GenericEngines, and without extension.
