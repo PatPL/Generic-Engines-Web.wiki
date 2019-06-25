@@ -10,5 +10,8 @@
 * [Multimode engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multimode-engine-config)
 * [Multiconfig engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multiconfig-engine-config)
 
+### Other
+* [Running Generic Engines Web offline](https://github.com/PatPL/Generic-Engines-Web/wiki/Offline-version-of-Generic-Engines-Web)
+
 ### How to contribute
 * [Adding your first engine to the website](https://github.com/PatPL/Generic-Engines-Web/wiki/Adding-a-new-model-to-the-website)
