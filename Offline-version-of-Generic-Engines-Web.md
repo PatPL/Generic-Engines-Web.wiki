@@ -31,5 +31,5 @@ Also, moving the folder or renaming any file could cause browser cache to be los
 
 `I found the answer. You need to toggle security.fileuri.strict_origin_policy to false by in "about:config". It affects "anything that does same-origin checks, including XMLHttpRequest, XSLT, and XBL."`
 
-###Chrome/Opera:
+### Chrome/Opera:
 No workaround as far as I know. Let me know if you find any.
