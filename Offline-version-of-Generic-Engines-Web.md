@@ -24,9 +24,12 @@ Local version of Generic Engines Web **WILL NOT** run in Chrome or Opera. While 
 
 Also, moving the folder or renaming any file could cause browser cache to be lost. Make sure the URL (in my example from screenshot above, `file:///C:/Users/Pat/Desktop/Generic-Engines-Web-master/index.html`) stays the same.
 
-Local CORS requests workaround:
-Firefox: [StackOverflow answer](https://stackoverflow.com/questions/14092833/how-to-have-a-local-html-file-make-xhr-cross-domain-requests-in-firefox-17)
+## Local CORS requests workaround:
+
+### Firefox:
+[StackOverflow answer](https://stackoverflow.com/questions/14092833/how-to-have-a-local-html-file-make-xhr-cross-domain-requests-in-firefox-17)
 
 `I found the answer. You need to toggle security.fileuri.strict_origin_policy to false by in "about:config". It affects "anything that does same-origin checks, including XMLHttpRequest, XSLT, and XBL."`
 
-Chrome/Opera: No workaround as far as I know. Let me know if you find any.
+###Chrome/Opera:
+No workaround as far as I know. Let me know if you find any.
