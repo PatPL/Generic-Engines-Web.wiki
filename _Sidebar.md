@@ -9,6 +9,7 @@
 * [Internal tank config](https://github.com/PatPL/Generic-Engines-Web/wiki/Internal-tank-config)
 * [Multimode engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multimode-engine-config)
 * [Multiconfig engine config](https://github.com/PatPL/Generic-Engines-Web/wiki/Multiconfig-engine-config)
+* [Exhaust effect config](https://github.com/PatPL/Generic-Engines-Web/wiki/Exhaust-effect-config)
 
 ### Other
 * [Running Generic Engines Web offline](https://github.com/PatPL/Generic-Engines-Web/wiki/Offline-version-of-Generic-Engines-Web)
