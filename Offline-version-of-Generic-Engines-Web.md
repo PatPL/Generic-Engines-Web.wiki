@@ -6,6 +6,8 @@ There are downsides to using the offline version though. You will have to manual
 
 Update: As of Firefox 68.0, this is locked in Firefox as well. A workaround will be at the bottom of this page.
 
+Update #2: Themes won't work at all in Chrome, due to the same issues that cause exporting to not work. Please, use firefox.
+
 ## How?
 
 [Download the current master branch on Generic-Engines-Web repository.](https://github.com/PatPL/Generic-Engines-Web/archive/master.zip)
