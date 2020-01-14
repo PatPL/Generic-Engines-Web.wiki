@@ -1,37 +1,26 @@
 ## Why?
 
-Running this website locally from a hard drive could speed up loading times, and save bandwidth if you have slow connection. Not only the page itself loads almost instantly, fetching all required files for exporting is literally instant. (Zipping still takes some time). Other than that, downloading offline version of Generic Engines Web will let you access the app without internet connection.
+Running this website locally from a hard drive could speed up loading times, and save bandwidth if you have slow connection. Not only the page itself loads almost instantly, fetching all required files for exporting is much faster as well. Other than that, downloading offline version of Generic Engines Web will let you access the app without internet connection.
 
-There are downsides to using the offline version though. You will have to manually update (Redownload) the website with every update. Other than that, **offline version only works with Firefox**. [That's because both Chrome and Opera don't allow sending requests to fetch files, when the website is opened locally](https://imgur.com/QJ0SLto.png)
-
-Update: As of Firefox 68.0, this is locked in Firefox as well. A workaround will be at the bottom of this page.
-
-Update #2: Themes won't work at all in Chrome, due to the same issues that cause exporting to not work. Please, use firefox.
+There are some downsides to using the offline version though. For example, you will have to track the updates yourself, and manually redownload the website after every update.
 
 ## How?
 
-[Download the current master branch on Generic-Engines-Web repository.](https://github.com/PatPL/Generic-Engines-Web/archive/master.zip)
+Navigate to the [Generic Engines Web repository](https://github.com/PatPL/Generic-Engines-Web). Make sure you're on the 'master' branch. Click on 'Clone or download' and select 'Download ZIP'.
 
-Then, unpack the folder anywhere on your device.
+![](https://imgur.com/5zd7W2u.png)
+
+Unpack the downloaded zip file anywhere on your device.
 
 ![](https://imgur.com/TNh5M9B.png)
 
-In the folder, find the 'index.html' file. Open the file in Firefox to open Generic Engines Web.
+To correctly work, Generic Engines Web's files need to be served to the browser by a web server. That's because some browsers' security measures block various features, when a website is accessed directly from a file (For example, asynchronous file fetching, required for exporting and themes, doesn't work with Chrome and Opera, and only works with Firefox after some tweaks in config)
 
-![](https://imgur.com/QZ65sx6.png)
+Any web server like Apache will work here, but in this guide I'll use my own simple webserver made for GE, EZ6U. [Get the latest version here](https://github.com/PatPL/EZ6U/releases). Make sure to download the correct version (Windows64/32 / Linux / Mac). Move the downloaded file to the Generic Engines Web directory.
 
-## Remember!
+![](https://imgur.com/wzOyDBP.png)
 
-Local version of Generic Engines Web **WILL NOT** run in Chrome or Opera. While the site will look like it's working OK, you won't be able to export the engines. [That's because both Chrome and Opera don't allow sending requests to fetch files, when the website is opened locally](https://imgur.com/QJ0SLto.png)
+Run EZ6U. It should start a command line, and open your default browser. Don't close the command line until you want to stop using GE; it needs to keep running in order to serve files for unloaded pictures, themes, or files needed to export the engines.
 
-Also, moving the folder or renaming any file could cause browser cache to be lost. Make sure the URL (in my example from screenshot above, `file:///C:/Users/Pat/Desktop/Generic-Engines-Web-master/index.html`) stays the same.
+![](https://imgur.com/ZezEGpJ.png)
 
-## Local CORS requests workaround:
-
-### Firefox:
-[StackOverflow answer](https://stackoverflow.com/questions/14092833/how-to-have-a-local-html-file-make-xhr-cross-domain-requests-in-firefox-17)
-
-`I found the answer. You need to toggle security.fileuri.strict_origin_policy to false by in "about:config". It affects "anything that does same-origin checks, including XMLHttpRequest, XSLT, and XBL."`
-
-### Chrome/Opera:
-No workaround as far as I know. Let me know if you find any.
